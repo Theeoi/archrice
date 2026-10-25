@@ -46,7 +46,7 @@
         "format": "{}",
         "return-type": "json",
         "interval": 5,
-        "exec": "/usr/local/bin/vpn-status.sh"
+        "exec": "$HOME/.local/bin/waybar-vpn-status.sh"
     },
     "pulseaudio": {
         "format": "{icon}",
