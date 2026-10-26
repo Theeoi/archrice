@@ -1,0 +1,48 @@
+{
+  "trigger_auto_manual": "Automatic",
+  "use_regex_to_check_for_tags": false,
+  "statusBar_trigger_indicator": true,
+  "folder_tag_pattern": [
+    {
+      "folder": "dnd",
+      "tag": "#dnd",
+      "pattern": ""
+    },
+    {
+      "folder": "atomer",
+      "tag": "#atom",
+      "pattern": ""
+    },
+    {
+      "folder": "molekyler",
+      "tag": "#molecule",
+      "pattern": ""
+    },
+    {
+      "folder": "källor",
+      "tag": "#source",
+      "pattern": ""
+    },
+    {
+      "folder": "blog",
+      "tag": "#blog",
+      "pattern": ""
+    },
+    {
+      "folder": "favoriter",
+      "tag": "#person",
+      "pattern": ""
+    },
+    {
+      "folder": "daily-notes",
+      "tag": "#dailynote",
+      "pattern": ""
+    }
+  ],
+  "use_regex_to_check_for_excluded_folder": false,
+  "excluded_folder": [
+    {
+      "folder": "_templates"
+    }
+  ]
+}
