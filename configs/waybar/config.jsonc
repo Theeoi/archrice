@@ -18,7 +18,8 @@
     ],
     // Modules configuration
     "clock": {
-        "format": "{:%H:%M - %a, %d %b}"
+        "format": "{:%H:%M - %a, %d %b}",
+        "tooltip": false
     },
     "battery": {
         "format": "{icon}",
@@ -26,7 +27,8 @@
         "format-charging": "{capacity}% ",
         "format-plugged": "",
         "format-alt": "{icon}",
-        "format-icons": ["", "", "", "", ""]
+        "format-icons": ["", "", "", "", ""],
+        "tooltip-format": "{timeTo} ({capacity}%)"
     },
     "bluetooth": {
         "format": "",
@@ -46,7 +48,7 @@
         "format": "{}",
         "return-type": "json",
         "interval": 5,
-        "exec": "/usr/local/bin/vpn-status.sh"
+        "exec": "$HOME/.local/bin/waybar-vpn-status.sh"
     },
     "pulseaudio": {
         "format": "{icon}",
@@ -61,6 +63,7 @@
             "phone": "",
             "car": "",
             "default": ["", "", "", ""]
-        }
+        },
+        "tooltip-format": "{desc} ({volume}%)"
     }
 }
