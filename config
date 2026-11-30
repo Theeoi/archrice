@@ -10,3 +10,6 @@ max-visible=3
 
 [urgency=high]
 default-timeout=0
+
+[app-name=battery-power-saver]
+on-button-left=exec tuned-adm profile powersave && makoctl dismiss -n "$id"
