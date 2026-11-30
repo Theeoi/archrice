@@ -25,8 +25,7 @@ tooltip label {
 #clock,
 #bluetooth,
 #pulseaudio,
-#network,
-#custom-vpn,
+#internet,
 #battery {
     background-color: rgba(40, 42, 54, 0.5);
     border: 2px solid rgba(98, 114, 164, 0.8);

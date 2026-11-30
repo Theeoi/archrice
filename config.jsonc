@@ -12,10 +12,13 @@
     "modules-right": [
         "bluetooth",
         "pulseaudio",
-        "network",
-        "custom/vpn",
+        "group/internet",
         "battery"
     ],
+    "group/internet": {
+        "orientation": "horizontal",
+        "modules": ["network", "custom/vpn"]
+    },
     // Modules configuration
     "clock": {
         "format": "{:%H:%M - %a, %d %b}",
