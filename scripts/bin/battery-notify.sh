@@ -62,9 +62,10 @@ check_battery() {
     elif ((percentage <= 25)); then
         if [[ -z "$last" ]]; then
             if notify-send \
+                --app-name=battery-power-saver \
                 --urgency=normal \
                 "Battery is low (${percentage}%)" \
-                "$message"; then
+                "$message${message:+$'\n'}Click to enable Power Saver."; then
                 printf '%s\n' 25 >"$STATE_FILE"
             fi
         fi
