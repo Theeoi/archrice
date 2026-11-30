@@ -13,16 +13,29 @@
         "bluetooth",
         "pulseaudio",
         "group/internet",
-        "battery"
+        "group/power"
     ],
     "group/internet": {
         "orientation": "horizontal",
         "modules": ["network", "custom/vpn"]
     },
+    "group/power": {
+        "orientation": "horizontal",
+        "modules": ["power-profiles-daemon", "battery"]
+    },
     // Modules configuration
     "clock": {
         "format": "{:%H:%M - %a, %d %b}",
         "tooltip": false
+    },
+    "power-profiles-daemon": {
+        "format": "{icon}",
+        "format-icons": {
+            "power-saver": "",
+            "balanced": "",
+            "performance": ""
+        },
+        "tooltip-format": "Power profile: {profile}"
     },
     "battery": {
         "format": "{icon}",
