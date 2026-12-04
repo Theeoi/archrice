@@ -44,7 +44,8 @@
         "format-plugged": "",
         "format-alt": "{icon}",
         "format-icons": ["", "", "", "", ""],
-        "tooltip-format": "{timeTo} ({capacity}%)"
+        "tooltip-format": "{timeTo} ({capacity}%)",
+        "cursor": "default"
     },
     "bluetooth": {
         "format": "",

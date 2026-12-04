@@ -46,8 +46,8 @@ tooltip label {
     margin-left: -10px;
 }
 
-#power #power-profiles-daemon {
-    padding-right: .5rem
+#power #battery {
+    margin-left: .5rem
 }
 
 #power {
