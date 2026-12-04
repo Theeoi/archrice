@@ -54,8 +54,9 @@
         "format-connected": " {device_alias}"
     },
     "network": {
+        "interface": "wlp192s0",
         "format-wifi": "{icon}",
-        "format-ethernet": "",
+        // "format-ethernet": "",
         "format-disconnected": "󰤮",
         "format-icons": ["󰤟", "󰤢", "󰤥", "󰤨"],
         "tooltip-format-wifi": "{essid} ({signalStrength}%)",

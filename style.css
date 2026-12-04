@@ -38,14 +38,7 @@ tooltip label {
     margin-left: 0;
 }
 
-#custom-vpn.connected {
-    padding: 0 10px 0 10px;
-    border-top-left-radius: 0;
-    border-bottom-left-radius: 0;
-    border-left-width: 0;
-    margin-left: -10px;
-}
-
+#internet #custom-vpn.connected,
 #power #battery {
     margin-left: .5rem
 }
