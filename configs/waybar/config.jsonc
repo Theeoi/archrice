@@ -44,7 +44,8 @@
         "format-plugged": "",
         "format-alt": "{icon}",
         "format-icons": ["", "", "", "", ""],
-        "tooltip-format": "{timeTo} ({capacity}%)"
+        "tooltip-format": "{timeTo} ({capacity}%)",
+        "cursor": "default"
     },
     "bluetooth": {
         "format": "",
@@ -53,8 +54,9 @@
         "format-connected": " {device_alias}"
     },
     "network": {
+        "interface": "wlp192s0",
         "format-wifi": "{icon}",
-        "format-ethernet": "",
+        // "format-ethernet": "",
         "format-disconnected": "󰤮",
         "format-icons": ["󰤟", "󰤢", "󰤥", "󰤨"],
         "tooltip-format-wifi": "{essid} ({signalStrength}%)",
@@ -71,8 +73,8 @@
         "format-muted": "",
         // "format-source": "󰍬",
         // "format-source-muted": "󰍭",
-        "format-bluetooth": "{icon}",
-        "format-bluetooth-muted": "",
+        "format-bluetooth": " {icon}",
+        "format-bluetooth-muted": " ",
         "format-icons": {
             "headphone": "",
             "headset": "",
