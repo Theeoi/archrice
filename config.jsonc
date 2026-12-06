@@ -73,8 +73,8 @@
         "format-muted": "",
         // "format-source": "󰍬",
         // "format-source-muted": "󰍭",
-        "format-bluetooth": "{icon}",
-        "format-bluetooth-muted": "",
+        "format-bluetooth": " {icon}",
+        "format-bluetooth-muted": " ",
         "format-icons": {
             "headphone": "",
             "headset": "",
