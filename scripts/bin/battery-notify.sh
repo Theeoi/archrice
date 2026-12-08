@@ -1,34 +1,16 @@
 #!/usr/bin/env bash
 
-readonly BAT_DEVICE="/org/freedesktop/UPower/devices/DisplayDevice"
+source /usr/local/lib/battery-utils.sh
+
 readonly STATE_FILE="${XDG_RUNTIME_DIR}/battery-notification-state"
 
 check_battery() {
     local state percentage time_to_empty last=""
 
-    # Collect relevant variables from upower
+    # Get battery status from UPower (through battery-utils.sh)
     read -r state percentage time_to_empty < <(
-        upower --show-info "$BAT_DEVICE" |
-            awk '
-                $1 == "state:" {
-                    state = $2
-                }
-                $1 == "percentage:" {
-                    gsub(/%/, "", $2)
-                    percentage = int($2)
-                }
-                $1 == "time" && $2 == "to" && $3 == "empty:" {
-                    sub(/^[[:space:]]*time to empty:[[:space:]]*/, "")
-                    time_to_empty = $0
-                }
-                END {
-                    print state, percentage, time_to_empty
-                }
-            '
-    )
-
-    # Don't do anything if we could not read from upower
-    [[ -n "$state" && -n "$percentage" ]] || return
+        read_battery
+    ) || return 0
 
     # Reset the state if we are charging.
     # Don't do anything during undefined state
@@ -72,8 +54,4 @@ check_battery() {
     fi
 }
 
-check_battery
-
-while IFS= read -r _; do
-    check_battery
-done < <(upower --monitor)
+monitor_battery check_battery
