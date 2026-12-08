@@ -1,0 +1,13 @@
+[Unit]
+Description=Battery charge limit management
+After=upower.service
+Wants=upower.service
+
+[Service]
+Type=exec
+ExecStart=/usr/local/bin/battery-charge-limit.sh monitor
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
